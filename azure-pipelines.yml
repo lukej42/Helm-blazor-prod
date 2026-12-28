@@ -15,7 +15,7 @@ resources:
 
 variables:
   # Container registry service connection established during pipeline creation
-  dockerRegistryServiceConnection: '66b9e955-d088-4051-91d0-95fd185dbae6'
+  dockerRegistryServiceConnection: '2430ce08-a2ea-496f-b130-c082a6c8ce27'
   imageRepository: 'lgexample654'
   containerRegistry: 'lgexample654.azurecr.io'
   dockerfilePath: '**/Dockerfile'
